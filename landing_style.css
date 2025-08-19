@@ -1,0 +1,118 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f6f8fa;
+    margin: 0;
+    padding: 0;
+    color: #222;
+}
+
+header {
+    background: #2d6cdf;
+    color: #fff;
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    color: #e0e7ff;
+    margin-top: 0.5rem;
+}
+
+nav {
+    background: #fff;
+    box-shadow: 0 2px 4px rgba(44, 62, 80, 0.07);
+    margin-bottom: 2rem;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin: 0 1rem;
+}
+
+nav a {
+    text-decoration: none;
+    color: #2d6cdf;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover, nav a.active {
+    background: #2d6cdf;
+    color: #fff;
+}
+
+main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.intro {
+    background: #eaf0fb;
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.features {
+    margin-bottom: 2rem;
+}
+
+.cards {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+    padding: 1.5rem;
+    width: 250px;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.card h3 {
+    margin-top: 0;
+    color: #2d6cdf;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 1rem;
+    color: #fff;
+    background: #2d6cdf;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.2s;
+}
+
+.card a:hover {
+    background: #1a4fa0;
+}
+
+footer {
+    background: #2d6cdf;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 2rem;
+    font-size: 0.95rem;
+    border-top: 1px solid #eaf0fb;
+}

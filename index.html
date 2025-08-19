@@ -1,0 +1,68 @@
+<!-- Michael Roger Collins, 7/7/25 -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSC102 Index Page</title>
+    <link rel="stylesheet" href="main.css">
+    <style>
+        #scienceJokeImage {
+            position: absolute;
+            left: 10px;
+            top: 300px;
+            transition: left 0.1s, top 0.1s;
+        }
+
+        #goofyCatImage {
+            position: absolute;
+            left: 100px;
+            top: 310px;
+            transition: left 0.1s, top 0.1s;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome to the CSC102 Home Page!</h1>
+        <nav>
+            <ul>
+                <li><a href="landing_page.html" class="active">Landing Page</a></li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="boards.html">Boards</a></li>
+                <li><a href="casino_game.html">Casino</a></li>
+                <li><a href="strings.html">Strings</a></li>
+                <li><a href="palindrome.html">Palindrome Checker</a></li>
+                <li><a href="burger_stats.html">Burger Stats</a></li>
+                <li><a href="table.html">Table</a></li>
+                <li><a href="youtubePage.html">YouTube Page</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <footer>
+        Michael Roger Collins<br>
+        University of Advancing Technology<br>
+        2625 W Baseline Rd<br>
+        Tempe, AZ 85283, USA<br><br><br>
+    </footer>
+
+    <div>
+        <button id="startBtn">Start</button>
+        <button id="stopBtn" disabled>Stop</button>
+    </div>
+
+    <p>
+        <img id="scienceJokeImage" src="joke.jpg">
+        <img id="goofyCatImage" src="funny-beluga-meme-cat-hd-transparent-background-735811696675541naaswhla0k.png">
+    </p>
+
+    <script src="eventImage.js"></script>
+
+
+    <!-- This is the background music that will play on a loop when the start button is pressed-->
+
+    <audio id="goofyMusic" src="kefka_theme.mp3" loop autoplay></audio>
+</body>
+</html>
